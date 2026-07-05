@@ -10,6 +10,8 @@ I enjoy cleaning data, analyzing trends, creating dashboards, and finding insigh
 - Excel
 - Python
 - Pandas
+- Numpy
+- Matplotlib
 - Tableau
 - Data Cleaning
 - Data Visualization
@@ -34,6 +36,6 @@ Tools used: SQL, Google Sheets, Tableau
 
 ## Contact
 
-LinkedIn: Add your LinkedIn link here  
-Tableau Public: Add your Tableau Public link here  
-Email: Add your email here
+LinkedIn: https://www.linkedin.com/in/srija-chintam-84663935b/
+Tableau Public: https://public.tableau.com/app/profile/srija.chintam/vizzes
+Email: kannesrija@gmail.com 
