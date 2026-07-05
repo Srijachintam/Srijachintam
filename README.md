@@ -37,5 +37,7 @@ Tools used: SQL, Google Sheets, Tableau
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/srija-chintam-84663935b/
+
 Tableau Public: https://public.tableau.com/app/profile/srija.chintam/vizzes
+
 Email: kannesrija@gmail.com 
