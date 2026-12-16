@@ -1,40 +1,29 @@
-# Hi, I'm Chintam Srija 👋
+# Hi, I'm Srija Chintam
 
-I am an aspiring Data Analyst with skills in SQL, Excel, Python, Tableau, and data visualization.
+Data Analyst based in Uppsala, Sweden, with skills in business intelligence, data analysis, data transformation, and visualization.
 
-I enjoy cleaning data, analyzing trends, creating dashboards, and finding insights that support better decision-making.
+I use SQL, Power BI, Python, Tableau, and Excel to transform raw data into meaningful business insights. My portfolio includes end-to-end analytics projects covering e-commerce, sales performance, customer behaviour, profitability and the Swedish housing market.
 
-## Skills
+### Technical Skills
 
-- SQL
-- Excel
-- Python
-- Pandas
-- Numpy
-- Matplotlib
-- Tableau
-- Data Cleaning
-- Data Visualization
-- Exploratory Data Analysis
+- **Business Intelligence:** Power BI, Tableau
+- **Databases:** SQL Server, SQLite
+- **Programming:** Python, Pandas, Matplotlib
+- **Data Transformation:** ETL, Power Query, data cleaning
+- **Data Modelling:** Relational data models
+- **Business Analytics:** DAX, KPI reporting, sales analysis, customer behaviour and trend analysis
+- **Other Tools:** Microsoft Excel, GitHub
 
-## Portfolio Projects
+### Selected Projects
 
-### IMDb Data Analysis
-Analyzed IMDb data to understand ratings, genres, release trends, and audience engagement.
+- Olist E-Commerce Performance Dashboard
+- NYC Airbnb SQL Analysis
+- Swedish Housing Market Analysis
+- Customer Personality Analysis
+- Maven Toys Sales Dashboard
+- Candy Sales and Profitability Analysis
 
-Tools used: Python, Pandas, Tableau
-
-### Swedish Housing Market Analysis
-Analyzed housing data to compare asking price, final price, price difference, and location-based trends.
-
-Tools used: Excel, SQL, Tableau
-
-### Remote Work Productivity Analysis
-Analyzed remote work data to understand productivity, work-life balance, and employee satisfaction.
-
-Tools used: SQL, Google Sheets, Tableau
-
-## Contact
+### Connect with me
 
 LinkedIn: https://www.linkedin.com/in/srija-chintam-84663935b/
 
